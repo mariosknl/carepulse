@@ -40,7 +40,7 @@ importers:
         version: 10.78.2(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(next@16.5.3(@babel/core@7.29.20)(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(webpack@5.113.0(postcss@8.5.35))
       '@tanstack/react-table':
         specifier: ^9.0.0
-        version: 9.3.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 9.3.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.1
@@ -1532,8 +1532,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@tanstack/react-table@9.3.7':
-    resolution: {integrity: sha512-x9LUOPHPDDa7wj7xy+0NxCjOM2/UvwFokgiQhtdQjjd1LgG7mUl6XWAHP+RIWmAs9S/fAtHTkO60RlF55UrpnQ==}
+  '@tanstack/react-table@9.3.8':
+    resolution: {integrity: sha512-dlxThf2gP41ZHmmxSSB3xK42mSgWC5B0GHZz7onaEP5R0ELinUxfgrVAFyE1MsBwx0W/PcKqLYBDAc71NynqVw==}
     engines: {node: '>=20'}
     peerDependencies:
       react: '>=18'
@@ -1541,8 +1541,8 @@ packages:
   '@tanstack/store@0.11.3':
     resolution: {integrity: sha512-/Mt3h2Qe67HmRMc5SJ+8jM2Fp7O4fBbwOlS0ujUvx34KgAvkvdLSHrJatv0PJG5fbvlDsACTawMMY4ptCpVI8w==}
 
-  '@tanstack/table-core@9.3.7':
-    resolution: {integrity: sha512-0D9ii8HNe+Age0UbklhwG3AJfim+vXwuwljfa+UNfuNHG0nKFeVCahryRTKkLgBp5K5/gbhLkgz2nOE6uD1TEA==}
+  '@tanstack/table-core@9.3.8':
+    resolution: {integrity: sha512-+6gvQJKRrKdoxXqwCxM1SLsLtH+BnwhcyqrPWlsIxnoqufhPPTgN2TwDm3acYBhZbSNv6zs8eM+5PfAXNVMplA==}
     engines: {node: '>=20'}
 
   '@types/estree@1.0.11':
@@ -2191,8 +2191,8 @@ packages:
   electron-to-chromium@1.5.509:
     resolution: {integrity: sha512-p8zAumtCz6co5gn5GYkHl5F490LuFCbbq6ZSOicjuLN3p8O9fGHRdUCDzn7z3bO9Y59BIqYwx1BMqrMI1sQhfg==}
 
-  electron-to-chromium@1.5.514:
-    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
+  electron-to-chromium@1.5.515:
+    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
 
   emoji-regex@9.2.2:
     resolution: {integrity: sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==}
@@ -3022,8 +3022,8 @@ packages:
     resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
 
-  node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
 
   object-assign@4.1.1:
@@ -4828,10 +4828,10 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@tanstack/react-table@9.3.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-table@9.3.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/react-store': 0.11.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/table-core': 9.3.7
+      '@tanstack/table-core': 9.3.8
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -4839,7 +4839,7 @@ snapshots:
 
   '@tanstack/store@0.11.3': {}
 
-  '@tanstack/table-core@9.3.7':
+  '@tanstack/table-core@9.3.8':
     dependencies:
       '@tanstack/store': 0.11.3
 
@@ -5319,8 +5319,8 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
+      electron-to-chromium: 1.5.515
+      node-releases: 2.0.71
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   buffer-from@1.1.2: {}
@@ -5448,7 +5448,7 @@ snapshots:
 
   electron-to-chromium@1.5.509: {}
 
-  electron-to-chromium@1.5.514: {}
+  electron-to-chromium@1.5.515: {}
 
   emoji-regex@9.2.2: {}
 
@@ -6348,7 +6348,7 @@ snapshots:
 
   node-releases@2.0.69: {}
 
-  node-releases@2.0.70: {}
+  node-releases@2.0.71: {}
 
   object-assign@4.1.1: {}
 
